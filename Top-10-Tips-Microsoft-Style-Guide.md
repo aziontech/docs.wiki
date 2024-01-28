@@ -1,0 +1,20 @@
+- [Use bigger ideas, fewer words](https://docs.microsoft.com/en-us/style-guide/top-10-tips-style-voice#use-bigger-ideas-fewer-words)
+    - Our modern design hinges on crisp minimalism. Shorter is always better.
+- [Write like you speak](https://docs.microsoft.com/en-us/style-guide/top-10-tips-style-voice#write-like-you-speak)
+    - Read your text aloud. Does it sound like something a real person would say? Be friendly and conversational. No. Robot. Words.
+- [Project friendliness](https://docs.microsoft.com/en-us/style-guide/top-10-tips-style-voice#project-friendliness)
+    - Use contractions: *it’s*, *you’ll*, *you’re*, *we’re*, *let’s*.
+- [Get to the point fast](https://docs.microsoft.com/en-us/style-guide/top-10-tips-style-voice#get-to-the-point-fast)
+    - Lead with what’s most important. Front-load keywords for scanning. Make customer choices and next steps obvious.
+- [Be brief](https://docs.microsoft.com/en-us/style-guide/top-10-tips-style-voice#be-brief)
+    - Give customers just enough information to make decisions confidently. Prune every excess word.
+- [When in doubt, don’t capitalize](https://docs.microsoft.com/en-us/style-guide/top-10-tips-style-voice#when-in-doubt-dont-capitalize)
+    - Default to sentence-style capitalization—capitalize only the first word of a heading or phrase and any proper nouns or names. Never Use Title Capitalization (Like This). Never Ever.
+- [Skip periods (and : ! ?)](https://docs.microsoft.com/en-us/style-guide/top-10-tips-style-voice#skip-periods-and---)
+    - Skip end punctuation on titles, headings, subheads, UI titles, and items in a list that are three or fewer words. Save the periods for paragraphs and body copy.
+- [Remember the last comma](https://docs.microsoft.com/en-us/style-guide/top-10-tips-style-voice#remember-the-last-comma)
+    - In a list of three or more items, include a comma before the conjunction. (The comma that comes before the conjunction is known as the Oxford or serial comma.)
+- [Don’t be spacey](https://docs.microsoft.com/en-us/style-guide/top-10-tips-style-voice#dont-be-spacey)
+    - Use only one space after periods, question marks, and colons—and no spaces around dashes. 
+- [Revise weak writing](https://docs.microsoft.com/en-us/style-guide/top-10-tips-style-voice#revise-weak-writing)
+    - Most of the time, start each statement with a verb. Edit out *you can* and *there is*, *there are*, *there were*.
