@@ -8,20 +8,18 @@
 ### [Top Rules Azion Style Guide](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide)
 
 # General Rules
-#### [Typographic](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#typographic)
-#### [Language and Grammar](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#language-and-grammar)
-#### [Headings](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#headings)
-#### [Lists](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#lists)
-#### [Punctuation](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#lists)
-#### [Numbers](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#numbers)
+### [Typographic](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#typographic)
+### [Language and Grammar](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#language-and-grammar)
+### [Headings](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#headings)
+### [Lists](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#lists)
+### [Punctuation](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#lists)
+### [Numbers](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#numbers)
+### [Documenting Procedures](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#procedures)
+### [Markdown conventions](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#markdown-conventions)
 
 # In-product documentation
-#### [Help Center](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#in-product-documentation-help-center)
-
-# Ops
-#### [Procedures](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#procedures)
-#### [Markdown conventions](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#markdown-conventions)
+### [Help Center](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#in-product-documentation-help-center)
 
 # More resources
-#### [Brand content](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#brand-content)
+### [Brand content](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#brand-content)
 ### [Glossary [WIP]](https://github.com/aziontech/docs/wiki/Glossary)
