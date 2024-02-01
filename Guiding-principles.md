@@ -9,6 +9,6 @@
 - General context.
 - What is this product or feature? How does it work?
 
-The [Diátaxis framework](https://diataxis.fr/) explains with details our guiding principles.
+The [Diátaxis framework](https://diataxis.fr/) explains in detail our guiding principles.
 
-For members of the Product Education team, see the Technical Writing Playbook for more details on tools and processes.
+For members of the Product Education team, check the [Technical Writing Playbook](https://github.com/aziontech/edtech/wiki/Technical-Writing-Playbook) for more details on tools and processes.
