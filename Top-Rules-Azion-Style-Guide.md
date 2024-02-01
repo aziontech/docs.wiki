@@ -1,6 +1,6 @@
-As mentioned before, we researched and got inspiration from some of the existing technical style guides and glossaries associated with our industry. However, we created our own definitions and rules to align with Azion general guidelines, as well as our internal definitions created from personal experience.
+As mentioned in the [Style Guide Overview](https://github.com/aziontech/docs/wiki/Technical-Writing-Style-Guide), we researched and got inspiration from some of the existing technical style guides and glossaries associated with our industry. However, we created our own definitions and rules to align with Azion's general guidelines, as well as our internal definitions created from experience.
 
-**Prioritizing style guides:**
+**Prioritizing style guides**:
 
 - Azion general guidelines
 - Azion Product Education team Style Guide (this document)
@@ -17,17 +17,15 @@ Azion rules:
 
 - Use bold for keywords, never whole sentences.
 - Don't use bold in links.
-- Use bold to indicate UI elements or configurations.
 - Requirement(s)/Requisito(s): format **Requirement(s)**/**Requisito(s)** in bold and add the requirement in the same line or you can list items with bullets or numbers. Example:
-    - **Requisito**: Antes de criar uma aplicação você deve (ou precisa) instalar o framework Frame.
-    - **Requisitos**: Antes de criar uma function você deve: * Instalar o Node.js. * Instanciar um projeto.
-- Name of programming languages and frameworks: Use bold with the term "linguagem de programação <nome_da_linguagem>"
+    - **Requisito**: antes de criar uma aplicação você deve (ou precisa) instalar o framework Frame.
+    - **Requisitos**: antes de criar uma function você deve: * Instalar o Node.js. * Instanciar um projeto.
+- Name of programming languages and frameworks: use bold with the term "linguagem de programação <nome_da_linguagem>"
     - The code is written in the programming language **JavaScript**.
 - File names:
     - The **names.txt** file contains a list of names.
-- In Azion Docs documentation: 
-    - Use bold to indicate UI elements, configurations, and products *only* the first time the term appears in each section or heading.
-    - Don't use bold for third-party names, products, elements etc.
+- Use bold to indicate UI elements, configurations, and products. For products, *only* the first time the term appears in each section or heading.
+- Don't use bold for third-party names, products, elements, etc.
 
 - **Italic**
 
@@ -60,9 +58,7 @@ General tip:
 
 - Lead with your objective.
 
-MS Style Guide recommendations: Make every word count. Concise, clear sentences save space, are easy to understand, and facilitate scanning. Use simple words with precise meanings, and remove words that don’t add substance.
-
-Avoid [wordiness](https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice#use-bigger-ideas-fewer-words), [adverbs](https://docs.microsoft.com/en-us/style-guide/word-choice/use-simple-words-concise-sentences), and [complex words](https://docs.microsoft.com/en-us/style-guide/word-choice/use-simple-words-concise-sentences).
+> MS Style Guide recommends making every word count. Concise, clear sentences save space, are easy to understand, and facilitate scanning. Use simple words with precise meanings, and remove words that don’t add substance. Avoid [wordiness](https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice#use-bigger-ideas-fewer-words), [adverbs](https://docs.microsoft.com/en-us/style-guide/word-choice/use-simple-words-concise-sentences), and [complex words](https://docs.microsoft.com/en-us/style-guide/word-choice/use-simple-words-concise-sentences).
 
 - In general, don't use "the" with products. Example: Access Real-Time Manager. **NOT** Access the Real-Time Manager.
 - If there's a complement to the product's name, such as "Application Acceleration module", "the" should be used. Example: The Application Acceleration module speeds up web applications and APIs.
@@ -70,30 +66,31 @@ Avoid [wordiness](https://learn.microsoft.com/en-us/style-guide/top-10-tips-styl
 Azion recommendations:
 
 - Write directly, clearly, and with a touch of familiarity.
-- Use American English unless you’re sending something personalized to someone in the UK/Europe. For example: “Organize” not “organise”.
+- Use **American English** unless you’re sending something personalized to someone in the UK/Europe. For example: “Organize” not “organise”.
 
-> MS Style Guide recommendation: try to keep writing suited to an international audience by using simple terms that can work across cultures (no culturally specific idioms).
+> MS Style Guide recommends trying to keep writing suited to an international audience by using simple terms that can work across cultures (no culturally specific idioms).
 
 - **Acronyms**
 
 Azion rule:
 
-- Acronyms should be preceded by definition/complete name when used for the first time. For example:
+- Acronyms should be preceded by definition/complete name when used for the first time. Example:
     - Two-Factor Authentication (2FA).
 
-Some exceptions can apply for common terms related to Azion or the technology market.
+Some exceptions can apply to common terms related to Azion or the technology market. Example:
+    - IP address, WAF.
 
 - **Capitalization**
 
 Azion rules:
 
-- Capitalize proper nouns (nouns that refer to a specific person, place, object, or location), including Azion products and platform.
-- Instances of products that customers create with our products aren't capitalized. Example: Customers use Edge Application to build their own edge applications. // Edge Functions allows you to build edge functions on Azion.
+- Capitalize proper nouns (nouns that refer to a specific person, place, object, or location), including Azion's products and platform.
+- Instances of products that customers create with our products aren't capitalized. Example: Customers use Edge Application to build their edge applications. // Edge Functions allows you to build edge functions on Azion.
 - Titles: use sentence-style capitalization. Exceptions: proper names, including Azion brand and products.
 - URLs and namespaces: always use lowercase capitalization.
-- Tables: use sentence-style capitalization for: table title, each column header, and texts in cells.
+- Tables: use sentence-style capitalization for table title, each column header, and texts in cells.
 
-> See also **Headings capitalization** in this style guide.
+> Check also [Headings capitalization](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#headings).
 
 - **Contractions**
 
@@ -109,13 +106,13 @@ Azion rules:
 
 Azion rules:
 
-We address the customer (addressee) using the second-person singular: **you**. Even though our documents may impact dozens or hundreds of people, we are speaking to the one person who is reading it. When our writing reflects this, it’s more economical and has a greater impact.
+We address the customer (addressee) using the second-person singular: **you**. Even though our documents may impact dozens or hundreds of people, we're speaking to the one person who is reading them. When our writing reflects this, it’s more economical and has a greater impact.
 
-Pronouns help the readers picture themselves in the doc and relate to what we’re saying. More than any other single technique, using “you” pulls users into the information and makes it relevant to them. When we use “you” to address users, they are more likely to understand what their responsibility is. 
+Pronouns help the readers picture themselves in the doc and relate to what we’re saying. More than any other single technique, using “you” pulls users into the information and makes it relevant to them. When we use “you” to address users, they're more likely to understand what their responsibility is. 
 
 For our usual technical documentation, the guideline is to use “YOU”, when referring to the customer and “IT” when referring to one of our products. This will help to avoid the personal pronouns and an eventual wrong use of them.
 
-It also helps to avoid gender bias.
+It also helps to *avoid gender bias*.
 
     **Grammatical person: Azion as writer**
 
@@ -129,13 +126,13 @@ Azion rule:
 
 - **Gender and gender bias**
 
-Avoid, as long as possible, to use [gender explicit pronouns](https://github.com/MicrosoftDocs/microsoft-style-guide/blob/master/styleguide/grammar/nouns-pronouns.md#pronouns-and-gender) in English as well (He, She, Her, Him) and, instead, use the neutral pronoun “They” whenever the genre of the person to whom you’re writing is irrelevant.
+Avoid, as long as possible, using [gender explicit pronouns](https://github.com/MicrosoftDocs/microsoft-style-guide/blob/master/styleguide/grammar/nouns-pronouns.md#pronouns-and-gender) in English as well (He, She, Her, Him) and, instead, use the neutral pronoun “They” whenever the genre of the person to whom you’re writing is irrelevant.
 
-Additionally, MS Style guide recommends to avoid [gender bias](https://github.com/MicrosoftDocs/microsoft-style-guide/blob/master/styleguide/grammar/nouns-pronouns.md#pronouns-and-gender) related to roles, professions and similar. For example: "Consider using 'camera operator(s)' instead of 'camera(?:m[ae]n|wom[ae]n)'."
+Additionally, the MS Style guide recommends avoiding [gender bias](https://github.com/MicrosoftDocs/microsoft-style-guide/blob/master/styleguide/grammar/nouns-pronouns.md#pronouns-and-gender) related to roles, professions and similar. Example: "Consider using 'camera operator(s)' instead of 'camera(?:m[ae]n|wom[ae]n)'."
 
 - **Passive voice**
 
-Throughout the text, we should always prioritize the active voice, because it gives a broader sense of responsibility and focuses on the action (verb) that is to occur, instead of the subject (noun). [Passive voice](https://learn.microsoft.com/en-us/style-guide/grammar/verbs) sentences often use more words, can be vague, and can lead to a tangle of prepositional phrases. Also, the use of singular nouns and verbs prevent confusion about whether a requirement applies to an individual or several groups.
+Throughout the text, we should always prioritize the active voice, because it gives a broader sense of responsibility and focuses on the action (verb) that is to occur, instead of the subject (noun). [Passive voice](https://learn.microsoft.com/en-us/style-guide/grammar/verbs) sentences often use more words, can be vague, and can lead to a tangle of prepositional phrases. Also, the use of singular nouns and verbs prevents confusion about whether a requirement applies to an individual or several groups.
 
 Examples:
 
@@ -156,7 +153,7 @@ Azion rules:
 
 Azion rule:
 
-- Mind the difference between writing units in English and in Brazilian Portuguese. Example:
+- Mind the difference between writing units in English and Brazilian Portuguese. Example:
     - 2,000 requests (EN)
     - 2.000 requisições (PT-BR)
 
@@ -208,7 +205,7 @@ The database owner can:
 - Add, delete, or modify a document.
 - Add, delete, or modify any information in the database.
 
-- **Numbering lists correctly**
+- **Numbering lists**
 
 Use a [numbered list](https://learn.microsoft.com/en-us/style-guide/scannable-content/lists) for sequential items (like a procedure) or prioritized items (like a top 10 list). Example:
 
@@ -220,14 +217,15 @@ To sign on to a database:
 
 - **Punctuating lists**
 
-Lists, whether numbered, in bullets, or inside tables, have specific rules for punctuation. The most common rule we use is to end items in a list with more than three words with a full stop (.).
+Lists, whether numbered, in bullets, or inside tables, have specific punctuation rules. The most common rule we use is to end items in a list with more than three words with a full stop (.).
 
 > See [Microsoft Lists - Punctuation](https://learn.microsoft.com/en-us/style-guide/scannable-content/lists#punctuation) for full details and scenarios.
 
 - **Tables**
 
-- In cells, overall, don't use a full stop at the end on the item.
-    - [MS rule](https://learn.microsoft.com/en-us/style-guide/scannable-content/tables#punctuation): "For the text in cells, use periods or other end punctuation only if the cells contain complete sentences or a mixture of fragments and sentences."
+- In cells, overall, don't use a full stop at the end of the item.
+
+> [MS rule](https://learn.microsoft.com/en-us/style-guide/scannable-content/tables#punctuation): "For the text in cells, use periods or other end punctuation only if the cells contain complete sentences or a mixture of fragments and sentences."
 
 ---
 
@@ -244,7 +242,7 @@ Azion rule:
 Azion rules:
 
 - Use colons when introducing a list (:), then capitalize at the beginning of the list.
-- Use lower case after a colon (:) in texts.
+- Use lowercase after a colon (:) in texts.
 
 - **Dashes**
 
@@ -252,13 +250,14 @@ Azion rules:
 
 - **Em dashes (—)** connect two thoughts or provide emphasis and don’t have a space on either side. 
 > Pro tip: the shortcut to em dash is Shift+Option+Hyphen on a Mac and alt+0151 on Windows.
+
 - **En dashes (–)** support a range of time or quantities and don’t have a space (50–70%).
 
 In Portuguese, dashes have spaces to separate them from the main sentence on both sides. *Avoid using dashes* according to the context.
 
 - **Ellipses**
 
-In general, don't use an [ellipsis](https://docs.microsoft.com/en-us/style-guide/punctuation/ellipses).
+In general, don't use [ellipses](https://docs.microsoft.com/en-us/style-guide/punctuation/ellipses).
 
 - **Exclamation Points**
 
@@ -302,11 +301,11 @@ Azion rule:
 Azion rule:
 
 - To describe a result and an example of the steps of a procedure. Put the action, a semicolon, and then the result or example. Example:
-    - 1. Clique no botão Abrir; a janela Open File é apresentada. 2. Defina um nome para a sua aplicação; por exemplo, my-web-app.
+    - 1. Clique no botão **Abrir**; a janela **Open File** é apresentada. 2. Defina um nome para a sua aplicação; por exemplo, *my-web-app*.
 
 [MS rule](https://docs.microsoft.com/en-us/style-guide/punctuation/semicolons):
 
-- Avoid colons in order to "simplify sentences". We can use it as a reminder to review the context and confirm if it's the exception mentioned above.
+- Avoid colons to "simplify sentences". We can use it as a reminder to review the context and confirm if it's the exception mentioned above.
 
 - **Periods**
 
@@ -314,7 +313,7 @@ Azion rules:
 
 - Don't use periods after titles and headings.
 - Don't use periods at the end of URLs.
-- Use periods (.) in tables when it's a complete sentence. Sometimes information comes as phrases!
+- For periods in tables, check the [Tables] section.
 
 - **Others**
 
@@ -352,13 +351,13 @@ MS rules:
 
 Azion rule:
 
-- Dollar sign goes before the number. Example: $1,000
+The dollar sign goes before the number. Example: $1,000
 
 - **Time**
 
 [MS recommendations](https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/term-collections/date-time-terms):
 
-- **24/7**: don't use. Use all day, every day, always, or something similar.
+- Don't use **24/7**. Use all day, every day, always, or something similar.
 - **AM**, **PM**: use *AM* and *PM* (preceded by a space). Use capital letters for *AM* and *PM*. Example: 10:45 AM / 6:30 PM
 
 - **Negative numbers**
@@ -390,7 +389,7 @@ Azion rules:
 
 ## Markdown conventions
 
-- To add italic, use *. Example: *word*
+- To add italics, use *. Example: *word*
 - To add lists, use -. Example:
     - First information.
     - Second information.
