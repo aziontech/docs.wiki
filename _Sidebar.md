@@ -1,4 +1,4 @@
-# [Technical Writing Style Guide]
+# Technical Writing Style Guide
 ### [Overview](https://github.com/aziontech/docs/wiki/Technical-Writing-Style-Guide)
 
 # Style Guide Foundations
