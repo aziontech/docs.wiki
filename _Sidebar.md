@@ -16,10 +16,10 @@
 ### [Numbers](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#numbers)
 ### [Documenting Procedures](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#procedures)
 ### [Markdown conventions](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#markdown-conventions)
+### [Brand content](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#brand-content)
 
 # In-product documentation
 ### [Help Center](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#in-product-documentation-help-center)
 
 # More resources
-### [Brand content](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#brand-content)
 ### [Glossary [WIP]](https://github.com/aziontech/docs/wiki/Glossary)
