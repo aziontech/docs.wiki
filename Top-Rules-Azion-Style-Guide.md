@@ -102,9 +102,9 @@ As mentioned in the [Style Guide Overview](https://github.com/aziontech/docs/wik
 
 **Azion rules**:
 
-- Use contractions like "I'm" instead of "I am" to be conversational.
-- Avoid contractions with verbs + nouns (Browser is/ NOT Browser's)
-- Use contractions 'nt ('don't')
+- Use contractions to be conversational. Example: It's the final step/NOT It is the final step.
+- Avoid contractions with verbs + nouns. Example: Browser is/ NOT Browser's.
+- Use contractions 'nt ('don't'). 
 
 ### Grammatical Person
 
@@ -124,7 +124,7 @@ It also helps to [avoid gender bias](https://github.com/aziontech/docs/wiki/Top-
 
 **Azion rule**:
 
-- Avoid using We, I, us, our, my, mine, and prioritize using the company's name when necessary.
+- Avoid using We, I, us, our, my, mine, and prioritize using the company's name when necessary. Example: Azion Support Team, not Our Support Team.
 
 ### Foreign terminology
 
@@ -226,7 +226,7 @@ Lists, whether numbered, in bullets, or inside tables, have specific punctuation
 
 **Azion rule**:
 
-- No spaces. Example: 100 km/hr, ⅕
+- No spaces. First letter after a bar in lower case (exception: proper names). Example: 100 km/hr, ⅕
 
 ### Colons
 
@@ -322,9 +322,17 @@ In Portuguese, there's no Oxford comma rule.
 
 **Azion rule**:
 
-- Use periods for decimals and commas to separate numbers over 100 (in English). Example:
+- In English: use periods for decimals and commas to separate numbers over 100. Example:
     - 10,000 or 25,456,990
     - 9.5 or 3.14159
+
+- In English: add a zero before the decimal point. Example: 0.25
+
+- In Portuguese (BR): use commas for decimals and periods to separate numbers over 100. Example:
+    - 10.000 or 25.456.990
+    - 9,5 or 3,14159
+
+- In Portuguese (BR): add a zero before the decimal comma. Example: 0,25
 
 ### Units
 
@@ -338,15 +346,17 @@ In Portuguese, there's no Oxford comma rule.
 
 - Use numerals for measurements of distance, temperature, volume, size, weight, pixels, points, and so on—even if the number is less than 10.
 - Add a zero before the decimal point for decimal fractions less than one.
-- Insert a space between the unit of measure and the numeral, or hyphenate if the measurement modifies a noun.
+- Insert a space between the unit of measure and the numeral, or hyphenate if the measurement modifies a noun. Example: 5 GB of storage, 15-inch screen.
 - Use abbreviations only with numbers in specific measurements, such as 20 MP, and don't follow the abbreviation with a period.
+- For texts in Brazilian Portuguese, insert a space between the unit and the numeral and write the units in lowercase.
 
 ### Dates
 
 **Azion rule**:
 
-- Dates are written in order of month-day-year.
+- Dates are written in order of month-day-year with bars, but prioritize using the full name of the month.
     - Example: 1/7/2022 or January 7, 2022
+- Days and months should be capitalized in English. Days and months shouldn't be capitalized in Brazilian Portuguese.
 
 MS rules:
 
@@ -357,7 +367,8 @@ MS rules:
 
 **Azion rule**:
 
-The dollar sign goes before the number. Example: $1,000
+- The dollar sign goes before the number. Example: $1,000
+- For texts in Brazilian Portuguese, use Real (R$) before the number, with space. Example: R$ 1.000
 
 ### Time
 
