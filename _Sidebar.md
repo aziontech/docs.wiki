@@ -19,7 +19,7 @@
 ### [Brand content](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#brand-content)
 
 # In-product documentation
-### [Help Center](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#in-product-documentation-help-center)
+### [Help Center](https://github.com/aziontech/docs/wiki/Help-Center)
 
 # More resources
 ### [Glossary [WIP]](https://github.com/aziontech/docs/wiki/Glossary)
