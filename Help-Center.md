@@ -17,4 +17,4 @@ The in-product documentation has specific style characteristics that must be fol
 
 > If it's absolutely necessary to add text between a numbered list, contact the UX Engineering team and ask them to add this functionality to selectors.
 
-If a specific rule isn't described in this section, you should follow the rules for the documentation portal.
+If a specific rule isn't described in this section, you should follow the [rules for the documentation site](https://github.com/aziontech/docs/wiki/Technical-Writing-Style-Guide).
