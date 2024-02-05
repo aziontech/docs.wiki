@@ -42,6 +42,12 @@ As mentioned in the [Style Guide Overview](https://github.com/aziontech/docs/wik
 
 - Don't underline. Only automatic underlining while using links.
 
+### Cross-links
+
+- If a new term appears within the product, link the item to the respective documentation.
+- Don't use bold in links.
+- Avoid linking short words. It helps accessibility to link longer words.
+
 ### Code Format
 
 **Azion rules**:
@@ -148,23 +154,6 @@ Examples:
 [MS recommendation](https://learn.microsoft.com/en-us/style-guide/top-10-tips-style-voice#use-bigger-ideas-fewer-words):
 
 - Try to keep sentences short (< 30 words).
-
----
-
-## Units
-
-**Azion rule**:
-
-- Mind the difference between writing units in English and Brazilian Portuguese. Example:
-    - 2,000 requests (EN)
-    - 2.000 requisições (PT-BR)
-
-[MS recommendation](https://docs.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/term-collections/units-of-measure-terms):
-
-- Use numerals for measurements of distance, temperature, volume, size, weight, pixels, points, and so on—even if the number is less than 10.
-- Add a zero before the decimal point for decimal fractions less than one.
-- Insert a space between the unit of measure and the numeral, or hyphenate if the measurement modifies a noun.
-- Use abbreviations only with numbers in specific measurements, such as 20 MP, and don't follow the abbreviation with a period.
 
 ---
 
@@ -296,11 +285,11 @@ In Portuguese, there's no Oxford comma rule.
 
 - En dashes (–) support a range of time or quantities and don’t have a space (50–70%).
 
-> See also [Dashes].
+> See also [Dashes](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#dashes).
 
-- **Semicolon**
+### Semicolon
 
-Azion rule:
+**Azion rule**:
 
 - To describe a result and an example of the steps of a procedure. Put the action, a semicolon, and then the result or example. Example:
     - 1. Clique no botão **Abrir**; a janela **Open File** é apresentada. 2. Defina um nome para a sua aplicação; por exemplo, *my-web-app*.
@@ -309,17 +298,17 @@ Azion rule:
 
 - Avoid colons to "simplify sentences". We can use it as a reminder to review the context and confirm if it's the exception mentioned above.
 
-- **Periods**
+### Periods
 
-Azion rules:
+**Azion rules**:
 
 - Don't use periods after titles and headings.
 - Don't use periods at the end of URLs.
 - For periods in tables, check the [Tables] section.
 
-- **Others**
+### Ampersand
 
-Azion rule:
+**Azion rule**:
 
 - Don't use &.
 
@@ -327,19 +316,34 @@ Azion rule:
 
 ## Numbers
 
-General tips:
+### General tips
 
 - Spell out numbers zero through nine, and use numerals for 10+.
 
-Azion rule:
+**Azion rule**:
 
 - Use periods for decimals and commas to separate numbers over 100 (in English). Example:
     - 10,000 or 25,456,990
     - 9.5 or 3.14159
 
-- **Dates**
+### Units
 
-Azion rule:
+**Azion rule**:
+
+- Mind the difference between writing units in English and Brazilian Portuguese. Example:
+    - 2,000 requests (EN)
+    - 2.000 requisições (PT-BR)
+
+[MS recommendation](https://docs.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/term-collections/units-of-measure-terms):
+
+- Use numerals for measurements of distance, temperature, volume, size, weight, pixels, points, and so on—even if the number is less than 10.
+- Add a zero before the decimal point for decimal fractions less than one.
+- Insert a space between the unit of measure and the numeral, or hyphenate if the measurement modifies a noun.
+- Use abbreviations only with numbers in specific measurements, such as 20 MP, and don't follow the abbreviation with a period.
+
+### Dates
+
+**Azion rule**:
 
 - Dates are written in order of month-day-year.
     - Example: 1/7/2022 or January 7, 2022
@@ -347,45 +351,39 @@ Azion rule:
 MS rules:
 
 - Don't use [ordinal numbers](https://docs.microsoft.com/en-us/style-guide/numbers#numbers-in-dates) for dates.
-- Always spell out the [name](https://docs.microsoft.com/en-us/style-guide/numbers#numbers-in-dates) of the month.
+- Always spell out the [name of the month](https://docs.microsoft.com/en-us/style-guide/numbers#numbers-in-dates).
 
-- **Currency**
+### Currency
 
-Azion rule:
+**Azion rule**:
 
 The dollar sign goes before the number. Example: $1,000
 
-- **Time**
+### Time
 
 [MS recommendations](https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/term-collections/date-time-terms):
 
 - Don't use **24/7**. Use all day, every day, always, or something similar.
 - **AM**, **PM**: use *AM* and *PM* (preceded by a space). Use capital letters for *AM* and *PM*. Example: 10:45 AM / 6:30 PM
 
-- **Negative numbers**
+### Negative numbers
 
 Use [en dash](https://docs.microsoft.com/en-us/style-guide/numbers), not a hyphen.
 
-- **Ordinal**
+### Ordinal
 
 [Don't add -ly](https://docs.microsoft.com/en-us/style-guide/numbers) to an ordinal number.
-
-- **Cross-links**
-
-- If a new term appears within the product, link the item to the respective documentation.
-- Don't use bold in links.
-- Avoid linking short words. It helps accessibility to link longer words.
 
 ---
 
 ## Procedures
 
-Azion rules:
+**Azion rules**:
 
 - Start a step-by-step with a sentence. Example:
     - To set up an API key, follow these steps:
 - Use numerals to indicate each step (1. , 2. ,...)
-    - When writing in Portuguese, avoid using defined articles on foreign words, such as “Plataforma de Edge Computing” or “Configurações de Cache Settings”. When necessary, see the Glossary.
+    - When writing in Portuguese, avoid using defined articles on foreign words, such as “Plataforma de Edge Computing” or “Configurações de Cache Settings”. When necessary, see the [Glossary](https://github.com/aziontech/docs/wiki/Glossary).
 
 ---
 
