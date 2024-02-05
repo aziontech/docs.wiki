@@ -112,7 +112,7 @@ Pronouns help the readers picture themselves in the doc and relate to what we’
 
 For our usual technical documentation, the guideline is to use “YOU”, when referring to the customer and “IT” when referring to one of our products. This will help to avoid personal pronouns and an eventual wrong use of them.
 
-It also helps to *avoid gender bias*.
+It also helps to [avoid gender bias](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#gender-and-gender-bias).
 
 #### Grammatical person: Azion as writer
 
@@ -130,7 +130,7 @@ Avoid, as long as possible, using [gender explicit pronouns](https://github.com/
 
 Additionally, the MS Style guide recommends avoiding [gender bias](https://github.com/MicrosoftDocs/microsoft-style-guide/blob/master/styleguide/grammar/nouns-pronouns.md#pronouns-and-gender) related to roles, professions and similar. Example: "Consider using 'camera operator(s)' instead of 'camera(?:m[ae]n|wom[ae]n)'."
 
-- **Passive voice**
+### Passive voice
 
 Throughout the text, we should always prioritize the active voice, because it gives a broader sense of responsibility and focuses on the action (verb) that is to occur, instead of the subject (noun). [Passive voice](https://learn.microsoft.com/en-us/style-guide/grammar/verbs) sentences often use more words, can be vague, and can lead to a tangle of prepositional phrases. Also, the use of singular nouns and verbs prevents confusion about whether a requirement applies to an individual or several groups.
 
@@ -139,9 +139,9 @@ Examples:
 - **Active**: The candidate believes that Congress must place a ceiling on the budget.
 - **Passive**: It is believed by the candidate that a ceiling must be placed on the budget by Congress.
 
-- **Sentence length**
+### Sentence length
 
-Azion rules:
+**Azion rules**:
 
 - Write directly, clearly, and with a touch of familiarity.
 
@@ -149,9 +149,11 @@ Azion rules:
 
 - Try to keep sentences short (< 30 words).
 
-- **Units**
+---
 
-Azion rule:
+## Units
+
+**Azion rule**:
 
 - Mind the difference between writing units in English and Brazilian Portuguese. Example:
     - 2,000 requests (EN)
@@ -168,21 +170,21 @@ Azion rule:
 
 ## Headings
 
-- **Heading acronyms**
+### Heading acronyms
 
 We can use consolidated acronyms in the titles, but it's still worth writing in full on the first line and then the acronym.
 
-> See also **Acronyms**.
+> See also [Acronyms](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#acronyms).
 
-- **Heading colons**
+### Heading colons
 
 Avoid using colons in a title or heading.
 
-- **Heading punctuation**
+### Heading punctuation
 
 Don't use end punctuation in [headings](https://docs.microsoft.com/en-us/style-guide/punctuation/periods).
 
-- **Heading capitalization**
+### Heading capitalization
 
 Use sentence-style capitalization. Exceptions: proper names, including Azion brand and products.
 
@@ -195,7 +197,7 @@ Examples:
 
 ## Lists
 
-- **Bulleted lists**
+### Bulleted lists
 
 Use a [bulleted list](https://learn.microsoft.com/en-us/style-guide/scannable-content/lists) for things that have something in common but don’t need to appear in a particular order. Example:
 
@@ -205,7 +207,7 @@ The database owner can:
 - Add, delete, or modify a document.
 - Add, delete, or modify any information in the database.
 
-- **Numbering lists**
+### Numbered lists
 
 Use a [numbered list](https://learn.microsoft.com/en-us/style-guide/scannable-content/lists) for sequential items (like a procedure) or prioritized items (like a top 10 list). Example:
 
@@ -215,13 +217,13 @@ To sign on to a database:
 2. In **Username**, enter your name.
 3. In **Password**, enter your password > select **OK**.
 
-- **Punctuating lists**
+### Punctuating lists
 
 Lists, whether numbered, in bullets, or inside tables, have specific punctuation rules. The most common rule we use is to end items in a list with more than three words with a full stop (.).
 
 > See [Microsoft Lists - Punctuation](https://learn.microsoft.com/en-us/style-guide/scannable-content/lists#punctuation) for full details and scenarios.
 
-- **Tables**
+### Tables
 
 - In cells, overall, don't use a full stop at the end of the item.
 
@@ -231,22 +233,22 @@ Lists, whether numbered, in bullets, or inside tables, have specific punctuation
 
 ## Punctuation
 
-- **Bars**
+### Bars
 
-Azion rule:
+**Azion rule**:
 
 - No spaces. Example: 100 km/hr, ⅕
 
-- **Colons**
+### Colons
 
-Azion rules:
+**Azion rules**:
 
 - Use colons when introducing a list (:), then capitalize at the beginning of the list.
 - Use lowercase after a colon (:) in texts.
 
-- **Dashes**
+### Dashes
 
-Azion rules:
+**Azion rules**:
 
 - **Em dashes (—)** connect two thoughts or provide emphasis and don’t have a space on either side. 
 > Pro tip: the shortcut to em dash is Shift+Option+Hyphen on a Mac and alt+0151 on Windows.
@@ -255,20 +257,20 @@ Azion rules:
 
 In Portuguese, dashes have spaces to separate them from the main sentence on both sides. *Avoid using dashes* according to the context.
 
-- **Ellipses**
+### Ellipses
 
 In general, don't use [ellipses](https://docs.microsoft.com/en-us/style-guide/punctuation/ellipses).
 
-- **Exclamation Points**
+### Exclamation Points
 
 Azion rules:
 
 - Avoid using them on Azion properties (.com emails, in product).
 - Limit their use in personal communication with customers.
 
-- **Hyphens**
+### Hyphens
 
-Azion rule:
+**Azion rule**:
 
 - Hyphens (-) connect two words that modify a noun and don’t have a space (real-time logging). 
 
@@ -276,25 +278,25 @@ Azion rule:
 
 - In general, don’t hyphenate words beginning with auto-, such as autoscale and autodial, unless it's necessary to avoid confusion. When in doubt, check [The American Heritage Dictionary](https://ahdictionary.com/).
 
-- **Oxford comma**
+### Oxford comma
 
 Always use the [Oxford comma](https://docs.microsoft.com/en-us/style-guide/punctuation/commas) in English.
 
 In Portuguese, there's no Oxford comma rule.
 
-- **Percentages**
+### Percentages
 
-Azion rule:
+**Azion rule**:
 
 - Immediately follow the number, no spaces. Example: 100%
 
-- **Ranges**
+### Ranges
 
-Azion rule:
+**Azion rule**:
 
 - En dashes (–) support a range of time or quantities and don’t have a space (50–70%).
 
-> See also Dashes.
+> See also [Dashes].
 
 - **Semicolon**
 
