@@ -11,14 +11,14 @@ As mentioned in the [Style Guide Overview](https://github.com/aziontech/docs/wik
 
 ## Typographic
 
-- **Bold**
+### Bold
 
-Azion rules:
+**Azion rules**:
 
 - Use bold for keywords, never whole sentences.
 - Don't use bold in links.
 - Requirement(s)/Requisito(s): format **Requirement(s)**/**Requisito(s)** in bold and add the requirement in the same line or you can list items with bullets or numbers. Example:
-    - **Requisito**: antes de criar uma aplicação você deve (ou precisa) instalar o framework Frame.
+    - **Requisito**: antes de criar uma aplicação você deve instalar o framework Frame.
     - **Requisitos**: antes de criar uma function você deve: * Instalar o Node.js. * Instanciar um projeto.
 - Name of programming languages and frameworks: use bold with the term "linguagem de programação <nome_da_linguagem>"
     - The code is written in the programming language **JavaScript**.
@@ -27,34 +27,34 @@ Azion rules:
 - Use bold to indicate UI elements, configurations, and products. For products, *only* the first time the term appears in each section or heading.
 - Don't use bold for third-party names, products, elements, etc.
 
-- **Italic**
+### Italic
 
-Azion rules:
+**Azion rules**:
 
 - Use italics to draw attention. Example:
     - *By activating Slice, the current cache key will be ignored and a new cache key will be formed.*
 - User-entered data. This rule doesn't apply to commands in the CLI or API interfaces. Example:
     - Choose a name for your edge function, such as *my-first-function*.
 
-- **Underline**
+### Underline
 
-Azion rule:
+**Azion rule**:
 
 - Don't underline. Only automatic underlining while using links.
 
-- **Code Format**
+### Code Format
 
-Azion rules:
+**Azion rules**:
 
 - Use code blocks to highlight code.
-- Commands, codes, and flags: Add **`** between items. Example:
+- Commands, codes, and flags: add **`** between items. Example:
     - `azioncli build`, `print (name)`, the `-y` flag enforces standard responses.
 
 ---
 
 ## Language and Grammar
 
-General tip:
+### General tips
 
 - Lead with your objective.
 
@@ -63,68 +63,68 @@ General tip:
 - In general, don't use "the" with products. Example: Access Real-Time Manager. **NOT** Access the Real-Time Manager.
 - If there's a complement to the product's name, such as "Application Acceleration module", "the" should be used. Example: The Application Acceleration module speeds up web applications and APIs.
 
-Azion recommendations:
+**Azion recommendations**:
 
 - Write directly, clearly, and with a touch of familiarity.
 - Use **American English** unless you’re sending something personalized to someone in the UK/Europe. For example: “Organize” not “organise”.
 
 > MS Style Guide recommends trying to keep writing suited to an international audience by using simple terms that can work across cultures (no culturally specific idioms).
 
-- **Acronyms**
+### Acronyms
 
-Azion rule:
+**Azion rules**:
 
 - Acronyms should be preceded by definition/complete name when used for the first time. Example:
     - Two-Factor Authentication (2FA).
 
-Some exceptions can apply to common terms related to Azion or the technology market. Example:
+- Some exceptions can apply to common terms related to Azion or the technology market. Example:
     - IP address, WAF.
 
-- **Capitalization**
+### Capitalization
 
-Azion rules:
+**Azion rules**:
 
 - Capitalize proper nouns (nouns that refer to a specific person, place, object, or location), including Azion's products and platform.
 - Instances of products that customers create with our products aren't capitalized. Example: Customers use Edge Application to build their edge applications. // Edge Functions allows you to build edge functions on Azion.
 - Titles: use sentence-style capitalization. Exceptions: proper names, including Azion brand and products.
 - URLs and namespaces: always use lowercase capitalization.
-- Tables: use sentence-style capitalization for table title, each column header, and texts in cells.
+- Tables: use sentence-style capitalization for the table title, each column header, and texts in cells.
 
 > Check also [Headings capitalization](https://github.com/aziontech/docs/wiki/Top-Rules-Azion-Style-Guide#headings).
 
-- **Contractions**
+### Contractions
 
-Azion rules:
+**Azion rules**:
 
 - Use contractions like "I'm" instead of "I am" to be conversational.
 - Avoid contractions with verbs + nouns (Browser is/ NOT Browser's)
 - Use contractions 'nt ('don't')
 
-- **Grammatical Person**
+### Grammatical Person
 
-    **Grammatical person: Customer as reader**
+#### Grammatical person: Customer as reader
 
-Azion rules:
+**Azion rules**:
 
-We address the customer (addressee) using the second-person singular: **you**. Even though our documents may impact dozens or hundreds of people, we're speaking to the one person who is reading them. When our writing reflects this, it’s more economical and has a greater impact.
+We address the customer (addressee) using the second-person singular: **you**. Even though our documents may impact dozens or hundreds of people, we're speaking to the one person reading them. When our writing reflects this, it’s more economical and has a greater impact.
 
 Pronouns help the readers picture themselves in the doc and relate to what we’re saying. More than any other single technique, using “you” pulls users into the information and makes it relevant to them. When we use “you” to address users, they're more likely to understand what their responsibility is. 
 
-For our usual technical documentation, the guideline is to use “YOU”, when referring to the customer and “IT” when referring to one of our products. This will help to avoid the personal pronouns and an eventual wrong use of them.
+For our usual technical documentation, the guideline is to use “YOU”, when referring to the customer and “IT” when referring to one of our products. This will help to avoid personal pronouns and an eventual wrong use of them.
 
 It also helps to *avoid gender bias*.
 
-    **Grammatical person: Azion as writer**
+#### Grammatical person: Azion as writer
 
-Azion rule:
+**Azion rule**:
 
 - Avoid using We, I, us, our, my, mine, and prioritize using the company's name when necessary.
 
-- **Foreign terminology**
+### Foreign terminology
 
 - Don't use Latin abbreviations (e.g., i.e.).
 
-- **Gender and gender bias**
+### Gender and gender bias
 
 Avoid, as long as possible, using [gender explicit pronouns](https://github.com/MicrosoftDocs/microsoft-style-guide/blob/master/styleguide/grammar/nouns-pronouns.md#pronouns-and-gender) in English as well (He, She, Her, Him) and, instead, use the neutral pronoun “They” whenever the genre of the person to whom you’re writing is irrelevant.
 
